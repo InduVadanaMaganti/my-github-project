@@ -1,1 +1,1 @@
-Welcome to my first Git repository!
+My first Git repository
